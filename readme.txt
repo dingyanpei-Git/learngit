@@ -6,3 +6,4 @@ Git has a mutable index called stage.
 11我i紧哦碰
 1uioi1哦8‘
 12丿12
+1iouhwi
